@@ -1,4 +1,265 @@
 {
-  "generated_at": "2026-11-29T20:26:00.080Z",
-  "updates": []
+  "generated_at": "2026-12-01T01:52:18.044Z",
+  "updates": [
+    {
+      "id": "7e45a559fd09",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Truth in Lending (Regulation Z)",
+      "summary": "The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd- Frank Act) amended TILA to require that the dollar threshold for exempt consumer credit transactions be adjusted annually by the annual percentage increase in",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "high",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z"
+    },
+    {
+      "id": "2a7ab57b0b06",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Consumer Leasing (Regulation M)",
+      "summary": "The Board and the Bureau (collectively, Agencies) are finalizing amendments to the official interpretations for the Agencies' regulations that implement the Consumer Leasing Act (CLA). The Dodd- Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) amended the CLA to require that the dollar threshold for exempt consumer leases be adjusted annually by the annual percentage increase in the Consumer Pric",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m"
+    },
+    {
+      "id": "520e86f10171",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
+      "summary": "The OCC, the Board, and the Bureau are finalizing amendments to the official interpretations for their regulations that implement section 129H of the Truth in Lending Act (TILA). Section 129H of TILA establishes special appraisal requirements for \"higher-risk mortgages,\" termed \"higher-priced mortgage loans\" or \"HPMLs\" in the agencies' regulations. The regulations provide that transactions of $25,000 or less are exem",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold"
+    },
+    {
+      "id": "9b669f62b9b5",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Cincinnati (UC) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24323/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh"
+    },
+    {
+      "id": "f5e1805fd80c",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Cincinnati (UC) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24322/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh"
+    },
+    {
+      "id": "13b79fa5d18a",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Intended Repatriation: University of California, Berkeley, Berkeley, CA",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of California, Berkeley intends to repatriate certain cultural items that meet the definition of sacred objects and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24321/notice-of-intended-repatriation-university-of-california-berkeley-berkeley-ca"
+    },
+    {
+      "id": "45d170d596e8",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Intended Repatriation: Fowler Museum at University of California Los Angeles, Los Angeles, CA",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Fowler Museum at University of California Los Angeles (UCLA) intends to repatriate certain cultural items that meet the definition of objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24320/notice-of-intended-repatriation-fowler-museum-at-university-of-california-los-angeles-los-angeles-ca"
+    },
+    {
+      "id": "9d4d0235aeb3",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Inventory Completion: University of Pennsylvania Museum of Archaeology and Anthropology, Philadelphia, PA",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Pennsylvania Museum of Archaeology and Anthropology (Penn Museum) has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24319/notice-of-inventory-completion-university-of-pennsylvania-museum-of-archaeology-and-anthropology"
+    },
+    {
+      "id": "531632c8feeb",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Inventory Completion: University of Pennsylvania Museum of Archaeology and Anthropology, Philadelphia, PA",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Pennsylvania Museum of Archaeology and Anthropology (Penn Museum) has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24318/notice-of-inventory-completion-university-of-pennsylvania-museum-of-archaeology-and-anthropology"
+    },
+    {
+      "id": "5e09c4945afc",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Inventory Completion: U.S. Department of the Interior, Bureau of Reclamation, California-Great Basin Region, Sacramento, CA",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the U.S. Department of the Interior, Bureau of Reclamation, California--Great Basin Region (Bureau of Reclamation) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24317/notice-of-inventory-completion-us-department-of-the-interior-bureau-of-reclamation-california-great"
+    },
+    {
+      "id": "b3e8b75ed1e1",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Intended Repatriation: Museum of the Grand Prairie, Mahomet, IL",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Museum of the Grand Prairie (MGP) intends to repatriate certain cultural items that meet the definition of objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24316/notice-of-intended-repatriation-museum-of-the-grand-prairie-mahomet-il"
+    },
+    {
+      "id": "22e3a3107cad",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Intended Repatriation: Rochester Museum & Science Center, Rochester, NY",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Rochester Museum & Science Center (RMSC) intends to repatriate certain cultural items that meet the definition of unassociated funerary objects and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24315/notice-of-intended-repatriation-rochester-museum-and-science-center-rochester-ny"
+    },
+    {
+      "id": "29aaae15fc7b",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Intended Repatriation: California State University, Sacramento, Sacramento, CA",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the California State University, Sacramento intends to repatriate a certain cultural item that meets the definition of an object of cultural patrimony and that has a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24314/notice-of-intended-repatriation-california-state-university-sacramento-sacramento-ca"
+    },
+    {
+      "id": "45efc21e7288",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Intended Repatriation: California State University, Sacramento, Sacramento, CA",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the California State University, Sacramento intends to repatriate certain cultural items that meet the definition of objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24313/notice-of-intended-repatriation-california-state-university-sacramento-sacramento-ca"
+    },
+    {
+      "id": "ef01c278de85",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Inventory Completion: Texas Archeological Research Laboratory, University of Texas at Austin, Austin, TX, and University of Texas at San Antonio Center for Archaeological Research, San Antonio, TX",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Texas Archeological Research Laboratory (TARL) and the University of Texas at San Antonio Center for Archaeological Research (CAR) have completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and In",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24312/notice-of-inventory-completion-texas-archeological-research-laboratory-university-of-texas-at-austin"
+    },
+    {
+      "id": "a3fcc1d7c825",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Inventory Completion: University of Wisconsin-Stevens Point, Madison, WI",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Wisconsin-Stevens Point has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24311/notice-of-inventory-completion-university-of-wisconsin-stevens-point-madison-wi"
+    },
+    {
+      "id": "7af79a8691db",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Intended Repatriation: California Department of Parks and Recreation, Sacramento, CA",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the California Department of Parks and Recreation intends to repatriate certain cultural items that meet the definition of unassociated funerary objects or objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24310/notice-of-intended-repatriation-california-department-of-parks-and-recreation-sacramento-ca"
+    },
+    {
+      "id": "0e77c83efb49",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Intended Repatriation: Peabody Museum of Archaeology and Ethnology, Harvard University, Cambridge, MA",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Peabody Museum of Archaeology and Ethnology, Harvard University (PMAE) intends to repatriate certain cultural items that meet the definition of sacred objects or objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24309/notice-of-intended-repatriation-peabody-museum-of-archaeology-and-ethnology-harvard-university"
+    },
+    {
+      "id": "92a90a4ade04",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Intended Repatriation: Santa Barbara Museum of Natural History, Santa Barbara, CA",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Santa Barbara Museum of Natural History intends to repatriate certain cultural items that meet the definition of unassociated funerary objects and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24308/notice-of-intended-repatriation-santa-barbara-museum-of-natural-history-santa-barbara-ca"
+    },
+    {
+      "id": "b1c802aaee9b",
+      "category": "LEGIS",
+      "date": "2026-11-30",
+      "title": "Notice of Inventory Completion: Pennsylvania Historical and Museum Commission, State Museum of Pennsylvania, Harrisburg, PA",
+      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Pennsylvania Historical and Museum Commission (PHMC), State Museum of Pennsylvania has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24307/notice-of-inventory-completion-pennsylvania-historical-and-museum-commission-state-museum-of"
+    }
+  ]
 }
