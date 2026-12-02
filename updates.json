@@ -1,265 +1,265 @@
 {
-  "generated_at": "2026-12-01T01:52:18.044Z",
+  "generated_at": "2026-12-02T10:45:15.977Z",
   "updates": [
     {
-      "id": "7e45a559fd09",
+      "id": "9637b979a849",
       "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Truth in Lending (Regulation Z)",
-      "summary": "The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd- Frank Act) amended TILA to require that the dollar threshold for exempt consumer credit transactions be adjusted annually by the annual percentage increase in",
+      "date": "2026-12-02",
+      "title": "Thanksgiving Day, 2026",
+      "summary": "Federal Register document (no abstract provided).",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24500/thanksgiving-day-2026"
+    },
+    {
+      "id": "6c26118840e3",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
+      "summary": "Federal Register document (no abstract provided).",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles"
+    },
+    {
+      "id": "7972d000d23c",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
+      "summary": "Federal Register document (no abstract provided).",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking"
+    },
+    {
+      "id": "621f53eda3b1",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Sunshine Act Meetings",
+      "summary": "Federal Register document (no abstract provided).",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24444/sunshine-act-meetings"
+    },
+    {
+      "id": "0eb5ef98a10e",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Cybersecurity and Infrastructure Security Agency Vulnerability Assessments",
+      "summary": "The Infrastructure Security Division (ISD), an office within Cybersecurity and Infrastructure Security Agency (CISA) submits the following information collection request) to the Office of Management and Budget for review and clearance. CISA previously published this information collection request in the Federal Register on July 11, 2026, for a 60-day public comment period. Three comments were received CISA. The purpo",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24442/information-collection-activities-submission-to-the-office-of-management-and-budget-for-review-and"
+    },
+    {
+      "id": "45887d2f3193",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Extension: Investment Company Act Form N-17f-1",
+      "summary": "Federal Register document (no abstract provided).",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24441/agency-information-collection-activities-submission-for-omb-review-comment-request-extension"
+    },
+    {
+      "id": "8e3405c7be30",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Proposed Exemption for Certain Prohibited Transactions Involving Sculptor Capital Management, Inc. and Its Affiliates (Sculptor) Located in New York, NY",
+      "summary": "If granted, this proposed exemption would permit Sculptor, formerly Och-Ziff Capital Management Group LLC, to rely on Prohibited Transaction Exemption (PTE) 84-14 (the QPAM exemption) notwithstanding a judgment of conviction involving a former subsidiary of Och-Ziff, if certain conditions are met.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "medium",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24440/proposed-exemption-for-certain-prohibited-transactions-involving-sculptor-capital-management-inc-and"
+    },
+    {
+      "id": "2263e8212fc8",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "60-Day Notice for the “NEA Arts in Health Resource Hub”",
+      "summary": "The National Endowment for the Arts (NEA), as part of its continuing effort to reduce paperwork and respondent burden, conducts a preclearance consultation program to provide the general public and Federal agencies with an opportunity to comment on proposed and/or continuing collections of information in accordance with the Paperwork Reduction Act of 1995. This program helps to ensure that requested data can be provi",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "medium",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24439/60-day-notice-for-the-nea-arts-in-health-resource-hub"
+    },
+    {
+      "id": "bb8d0ec1182a",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Tart Cherries Grown in Michigan, New York, Pennsylvania, Oregon, Utah, Washington, and Wisconsin; Notice of Request for Extension and Revision of a Currently Approved Information Collection",
+      "summary": "In accordance with the Paperwork Reduction Act of 1995, this notice announces the Agricultural Marketing Service's (AMS) intention to request an extension for, and revision to, a currently approved information collection for Tart Cherries Grown in Michigan, New York, Pennsylvania, Oregon, Utah, Washington, and Wisconsin, pursuant to Marketing Order No. 930.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24438/tart-cherries-grown-in-michigan-new-york-pennsylvania-oregon-utah-washington-and-wisconsin-notice-of"
+    },
+    {
+      "id": "919a3a5c9f52",
+      "category": "FDA",
+      "date": "2026-12-02",
+      "title": "Agency Information Collection Activities; Administration of U.S. Fish and Wildlife Service Investigational New Animal Drug (INAD) Program",
+      "summary": "In accordance with the Paperwork Reduction Act of 1995, we, the U.S. Fish and Wildlife Service (Service), are proposing to renew an information collection with revisions.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24437/agency-information-collection-activities-administration-of-us-fish-and-wildlife-service"
+    },
+    {
+      "id": "2d10a4b6b10e",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Amendment of Class D and Class E Airspace; Naples, FL",
+      "summary": "This action corrects a notice of proposed rulemaking (NPRM) that the FAA published in the Federal Register on November 18, 2026, proposing to amend Class D and Class E airspace at Naples, FL. Subsequent to publication, it was discovered that the NPRM was published with the incorrect FAA docket number and airspace docket number used in two instances each. This action corrects those typographical errors.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "medium",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24436/amendment-of-class-d-and-class-e-airspace-naples-fl"
+    },
+    {
+      "id": "da2c76c1a86c",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Notice of Intent To Request Revision and Extension of a Currently Approved Information Collection",
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 this notice announces the intention of the National Agricultural Statistics Service (NASS) to request revision and extension of a currently approved information collection, the Hemp Production and Disposition Inquiry.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24435/notice-of-intent-to-request-revision-and-extension-of-a-currently-approved-information-collection"
+    },
+    {
+      "id": "2a9ef4e92702",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Annual Financial and Actuarial Information Reporting",
+      "summary": "The Pension Benefit Guaranty Corporation (PBGC) is proposing to amend its regulation on Annual Financial and Actuarial Information Reporting to add a new reporting waiver for companies that present a low risk to the pension insurance system because they have adequate capacity to meet their financial obligations. The proposal mirrors elements of the low-default-risk waiver under PBGC's regulation on Reportable Events ",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24434/annual-financial-and-actuarial-information-reporting"
+    },
+    {
+      "id": "c9f0c322a34f",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Information Collection; Special Use Administration",
+      "summary": "In accordance with the Paperwork Reduction Act of 1995, the Forest Service (Agency) is seeking comments from all interested individuals and organizations on the revision of a currently approved information collection, 0596-0082 Special Use Administration.",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24433/information-collection-special-use-administration"
+    },
+    {
+      "id": "c9fce5e1de56",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Notice of Intent To Request Revision and Extension of a Currently Approved Information Collection",
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 this notice announces the intention of the National Agricultural Statistics Service (NASS) to request revision and extension of a currently approved information collection, the Honey and Honey Bee surveys. Revision to burden hours may be needed due to changes in the size of the target population, sampling design, and/or questionnaire length. Burden for a second m",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24432/notice-of-intent-to-request-revision-and-extension-of-a-currently-approved-information-collection"
+    },
+    {
+      "id": "beffa47a2102",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Richard G. Kantwill, D.D.S.; Decision and Order",
+      "summary": "Federal Register document (no abstract provided).",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24431/richard-g-kantwill-dds-decision-and-order"
+    },
+    {
+      "id": "17e2b955d5f4",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Krista J. Blackstone, P.A.; Decision and Order",
+      "summary": "Federal Register document (no abstract provided).",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24430/krista-j-blackstone-pa-decision-and-order"
+    },
+    {
+      "id": "785bd5e13a1a",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Exhibition-Determinations: “Mondrian Boogie Woogie” Exhibition",
+      "summary": "Notice is hereby given of the following determinations: I hereby determine that certain objects being imported from abroad pursuant to agreements with their foreign owners or custodians for temporary display in the exhibition \"Mondrian Boogie Woogie\" at The Museum of Modern Art, New York, New York, and at possible additional exhibitions or venues yet to be determined, are of cultural significance, and, further, that ",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "low",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24429/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations"
+    },
+    {
+      "id": "c15133dc1b2f",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Agency Information Collection Activities: Proposed Request",
+      "summary": "Federal Register document (no abstract provided).",
+      "tags": [
+        "Federal Register"
+      ],
+      "priority": "medium",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24428/agency-information-collection-activities-proposed-request"
+    },
+    {
+      "id": "eb6be2ecb2e2",
+      "category": "LEGIS",
+      "date": "2026-12-02",
+      "title": "Fisheries of the Northeastern United States; Atlantic Surfclam and Ocean Quahog Fisheries; Proposed 2027-2028 Fishing Quotas",
+      "summary": "NMFS proposes to implement status quo commercial quotas for the Atlantic surfclam and ocean quahog fisheries for 2027 and projects status quo quotas for 2028. This action is necessary to establish allowable harvest levels of Atlantic surfclams and ocean quahogs that will prevent overfishing and allow harvesting of optimum yield. This action also proposes to suspend the minimum shell size for Atlantic surfclams for th",
       "tags": [
         "Federal Register"
       ],
       "priority": "high",
       "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z"
-    },
-    {
-      "id": "2a7ab57b0b06",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Consumer Leasing (Regulation M)",
-      "summary": "The Board and the Bureau (collectively, Agencies) are finalizing amendments to the official interpretations for the Agencies' regulations that implement the Consumer Leasing Act (CLA). The Dodd- Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) amended the CLA to require that the dollar threshold for exempt consumer leases be adjusted annually by the annual percentage increase in the Consumer Pric",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m"
-    },
-    {
-      "id": "520e86f10171",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
-      "summary": "The OCC, the Board, and the Bureau are finalizing amendments to the official interpretations for their regulations that implement section 129H of the Truth in Lending Act (TILA). Section 129H of TILA establishes special appraisal requirements for \"higher-risk mortgages,\" termed \"higher-priced mortgage loans\" or \"HPMLs\" in the agencies' regulations. The regulations provide that transactions of $25,000 or less are exem",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold"
-    },
-    {
-      "id": "9b669f62b9b5",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Cincinnati (UC) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24323/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh"
-    },
-    {
-      "id": "f5e1805fd80c",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Cincinnati (UC) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24322/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh"
-    },
-    {
-      "id": "13b79fa5d18a",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Intended Repatriation: University of California, Berkeley, Berkeley, CA",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of California, Berkeley intends to repatriate certain cultural items that meet the definition of sacred objects and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24321/notice-of-intended-repatriation-university-of-california-berkeley-berkeley-ca"
-    },
-    {
-      "id": "45d170d596e8",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Intended Repatriation: Fowler Museum at University of California Los Angeles, Los Angeles, CA",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Fowler Museum at University of California Los Angeles (UCLA) intends to repatriate certain cultural items that meet the definition of objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24320/notice-of-intended-repatriation-fowler-museum-at-university-of-california-los-angeles-los-angeles-ca"
-    },
-    {
-      "id": "9d4d0235aeb3",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Inventory Completion: University of Pennsylvania Museum of Archaeology and Anthropology, Philadelphia, PA",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Pennsylvania Museum of Archaeology and Anthropology (Penn Museum) has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24319/notice-of-inventory-completion-university-of-pennsylvania-museum-of-archaeology-and-anthropology"
-    },
-    {
-      "id": "531632c8feeb",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Inventory Completion: University of Pennsylvania Museum of Archaeology and Anthropology, Philadelphia, PA",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Pennsylvania Museum of Archaeology and Anthropology (Penn Museum) has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24318/notice-of-inventory-completion-university-of-pennsylvania-museum-of-archaeology-and-anthropology"
-    },
-    {
-      "id": "5e09c4945afc",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Inventory Completion: U.S. Department of the Interior, Bureau of Reclamation, California-Great Basin Region, Sacramento, CA",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the U.S. Department of the Interior, Bureau of Reclamation, California--Great Basin Region (Bureau of Reclamation) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24317/notice-of-inventory-completion-us-department-of-the-interior-bureau-of-reclamation-california-great"
-    },
-    {
-      "id": "b3e8b75ed1e1",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Intended Repatriation: Museum of the Grand Prairie, Mahomet, IL",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Museum of the Grand Prairie (MGP) intends to repatriate certain cultural items that meet the definition of objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24316/notice-of-intended-repatriation-museum-of-the-grand-prairie-mahomet-il"
-    },
-    {
-      "id": "22e3a3107cad",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Intended Repatriation: Rochester Museum & Science Center, Rochester, NY",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Rochester Museum & Science Center (RMSC) intends to repatriate certain cultural items that meet the definition of unassociated funerary objects and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24315/notice-of-intended-repatriation-rochester-museum-and-science-center-rochester-ny"
-    },
-    {
-      "id": "29aaae15fc7b",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Intended Repatriation: California State University, Sacramento, Sacramento, CA",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the California State University, Sacramento intends to repatriate a certain cultural item that meets the definition of an object of cultural patrimony and that has a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24314/notice-of-intended-repatriation-california-state-university-sacramento-sacramento-ca"
-    },
-    {
-      "id": "45efc21e7288",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Intended Repatriation: California State University, Sacramento, Sacramento, CA",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the California State University, Sacramento intends to repatriate certain cultural items that meet the definition of objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24313/notice-of-intended-repatriation-california-state-university-sacramento-sacramento-ca"
-    },
-    {
-      "id": "ef01c278de85",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Inventory Completion: Texas Archeological Research Laboratory, University of Texas at Austin, Austin, TX, and University of Texas at San Antonio Center for Archaeological Research, San Antonio, TX",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Texas Archeological Research Laboratory (TARL) and the University of Texas at San Antonio Center for Archaeological Research (CAR) have completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and In",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24312/notice-of-inventory-completion-texas-archeological-research-laboratory-university-of-texas-at-austin"
-    },
-    {
-      "id": "a3fcc1d7c825",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Inventory Completion: University of Wisconsin-Stevens Point, Madison, WI",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Wisconsin-Stevens Point has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24311/notice-of-inventory-completion-university-of-wisconsin-stevens-point-madison-wi"
-    },
-    {
-      "id": "7af79a8691db",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Intended Repatriation: California Department of Parks and Recreation, Sacramento, CA",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the California Department of Parks and Recreation intends to repatriate certain cultural items that meet the definition of unassociated funerary objects or objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24310/notice-of-intended-repatriation-california-department-of-parks-and-recreation-sacramento-ca"
-    },
-    {
-      "id": "0e77c83efb49",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Intended Repatriation: Peabody Museum of Archaeology and Ethnology, Harvard University, Cambridge, MA",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Peabody Museum of Archaeology and Ethnology, Harvard University (PMAE) intends to repatriate certain cultural items that meet the definition of sacred objects or objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24309/notice-of-intended-repatriation-peabody-museum-of-archaeology-and-ethnology-harvard-university"
-    },
-    {
-      "id": "92a90a4ade04",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Intended Repatriation: Santa Barbara Museum of Natural History, Santa Barbara, CA",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Santa Barbara Museum of Natural History intends to repatriate certain cultural items that meet the definition of unassociated funerary objects and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24308/notice-of-intended-repatriation-santa-barbara-museum-of-natural-history-santa-barbara-ca"
-    },
-    {
-      "id": "b1c802aaee9b",
-      "category": "LEGIS",
-      "date": "2026-11-30",
-      "title": "Notice of Inventory Completion: Pennsylvania Historical and Museum Commission, State Museum of Pennsylvania, Harrisburg, PA",
-      "summary": "In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Pennsylvania Historical and Museum Commission (PHMC), State Museum of Pennsylvania has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.",
-      "tags": [
-        "Federal Register"
-      ],
-      "priority": "low",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24307/notice-of-inventory-completion-pennsylvania-historical-and-museum-commission-state-museum-of"
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24427/fisheries-of-the-northeastern-united-states-atlantic-surfclam-and-ocean-quahog-fisheries-proposed"
     }
   ]
 }
